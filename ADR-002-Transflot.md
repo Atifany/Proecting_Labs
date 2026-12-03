@@ -88,11 +88,11 @@ transflot/<br>
 Отказоустойчивость. Для неё нужны durable-очереди, retry с backoff и идемпотентные потребители, потому что доставка событий может дублироваться из-за принципа at-least-once.<br>
 
 Оценки MTTS (требуют замера):<br>
-Сервисы												Оценка<br>
-Лёгкие consumers (telemetry, notification)			15–30 с<br>
-public-transport-api, identity-service				20–40 с<br>
-payment-ticketing-service, vehicle-route-service	25–45 с<br>
-analytics-service, reporting-service				30–60 с<br>
+| Сервисы                                          |  Оценка<br>
+| Лёгкие consumers (telemetry, notification)       |  15–30 с<br>
+| public-transport-api, identity-service           |  20–40 с<br>
+| payment-ticketing-service, vehicle-route-service |  25–45 с<br>
+| analytics-service, reporting-service             |  30–60 с<br>
 
 Что усложняется<br>
 Аспект				Цена<br>
